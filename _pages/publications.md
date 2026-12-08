@@ -22,7 +22,7 @@ Book Chapter
 
 Selected Working Papers
 ----------
-- Xu, H., Cao, Y., **Liu, W.** Joint Dynamic Pricing and Handling-Capacity Management in Relocation-Enabled Park-and-Charge Facilities.
+- Xu, H., Cao, Y., **Liu, W.** Managing Scarce Charging Capacity through Vehicle Relocation Policy.
 - Cao, Y., Lin, J., **Liu, W.** Dynamic Pricing for Drone Delivery with Swappable Batteries: Learning Marginal Energy Values.
 - Zhu, X., **Liu, W.** Dynamic admission and freight flow allocation policies for multi-hub air-rail integrated co-modality.
 - He, Q., **Liu, W.** Distributionally robust hybrid fleet sizing and scheduling for multi-service electric vehicle platforms.
